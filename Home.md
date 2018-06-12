@@ -1,0 +1,1 @@
+![Two-dimensional disclination defect in confined lamellae in a symmetric diblock system.](corinne-carpenter.github.io/Disclination.png)Two-dimensional disclination defect in confined lamellae in a symmetric diblock system.
